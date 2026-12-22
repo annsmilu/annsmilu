@@ -1,41 +1,69 @@
-Hi there! 👋
+# Hi there! 👋 I'm Ann
 
-Welcome to my GitHub profile!
+🎓 B.Tech Computer Science and Engineering and Business Systems (CEBS) Student
 
-I'm a B.Tech student passionate about technology, programming, and problem-solving. I'm continuously learning and exploring new technologies while building projects to improve my skills.
+I'm an enthusiastic technology student interested in software development, data analytics, and problem-solving. I enjoy learning new technologies and applying my knowledge through practical projects.
 
-👩‍💻 About Me
+## 👩‍💻 About Me
 
-- 🎓 B.Tech Student
-- 💻 Interested in Software Development
-- 🌱 Exploring Data Science, AI, and Machine Learning
-- 📚 Learning through projects and coding practice
-- 🚀 Always curious to learn and build something new
+- 🎓 Undergraduate CEBS Student
+- 💻 Interested in Software Development and Business Analytics
+- 🌱 Exploring Python, Data Science, AI and Machine Learning
+- 📊 Interested in Data Analytics and Technology-driven solutions
+- 🚀 Learning by building projects and solving coding challenges
 
-🛠️ Technologies & Tools
+## 🛠️ Technical Skills
 
-- Languages: Java, C
-- Database: MySQL
-- Concepts: Object-Oriented Programming, Data Structures
-- Tools: Git, GitHub
+**Programming Languages**
+- Java
+- Python
+- C
 
-📌 Featured Projects
+**Database**
+- MySQL
+- SQL
 
-📚 Library Management System
+**Core Concepts**
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- Database Management Systems
 
+**Tools**
+- Git and GitHub
+- VS Code
+- IntelliJ IDEA
+
+## 📌 Featured Projects
+
+### 🏨 Smart Hostel Administration and Monitoring System
+A Java-based hostel management project designed to simplify hostel administration and monitoring.
+
+[View Repository](https://github.com/annsmilu/Smart-Hostel-Administration-System)
+
+### 📚 Library Management System
 A Java Swing-based application integrated with MySQL using JDBC. Includes user registration, book management, borrowing, returning, and transaction tracking.
 
-💻 Preemptive Priority CPU Scheduling
+### 💻 Preemptive Priority CPU Scheduling
+An implementation of the Preemptive Priority CPU Scheduling algorithm, demonstrating operating system scheduling concepts.
 
-An implementation of the Preemptive Priority CPU Scheduling algorithm.
+### 🧩 LeetCode Solutions
+A collection of coding problems and solutions focused on improving programming skills and algorithmic thinking.
 
-🧩 LeetCode Solutions
+## 🌱 Currently Learning
 
-A collection of coding problems and solutions for practicing programming and problem-solving.
+- Python for Data Analytics
+- SQL and Database Management
+- Data Visualization
+- Business Analytics
+- Software Project Management
 
-🌱 My Goal
+## 🎯 My Goal
 
-To continuously improve my programming skills, explore emerging technologies, and build meaningful projects.
+To strengthen my technical and analytical skills, develop practical projects, and build solutions that connect technology with real-world business problems.
+
+## 🤝 Connect With Me
+
+- GitHub: [@annsmilu](https://github.com/annsmilu)
 
 ---
 
