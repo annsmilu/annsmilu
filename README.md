@@ -1,38 +1,42 @@
-Hey there! 👋 Welcome to my GitHub!
+Hi there! 👋
 
-I'm a B.Tech student exploring the world of programming, software development and Data Science.
+Welcome to my GitHub profile!
+
+I'm a B.Tech student passionate about technology, programming, and problem-solving. I'm continuously learning and exploring new technologies while building projects to improve my skills.
 
 👩‍💻 About Me
 
-- 🎓 B.Tech Student – Computer Science and Engineering & Business Systems
-- 💻 Interested in Java, Python and problem-solving.
-- 🌱 Learning Data Structures, Algorithms and Object-Oriented Programming.
-- 🤖 Exploring Machine Learning and Data Science.
-- 🚀 Building academic and personal projects.
+- 🎓 B.Tech Student
+- 💻 Interested in Software Development
+- 🌱 Exploring Data Science, AI, and Machine Learning
+- 📚 Learning through projects and coding practice
+- 🚀 Always curious to learn and build something new
 
-🛠️ Technologies & Skills
+🛠️ Technologies & Tools
 
-- Java
-- Python
-- C
-- SQL
-- Object-Oriented Programming
-- Data Structures and Algorithms
+- Languages: Java, C
+- Database: MySQL
+- Concepts: Object-Oriented Programming, Data Structures
+- Tools: Git, GitHub
 
-📌 My Projects
+📌 Featured Projects
 
-- 📚 Library Management System – Java OOP
-- 💻 LeetCode Solutions – C
-- ⚙️ Preemptive Priority CPU Scheduling
+📚 Library Management System
 
-🎯 My Goal
+A Java Swing-based application integrated with MySQL using JDBC. Includes user registration, book management, borrowing, returning, and transaction tracking.
 
-To learn continuously, develop practical skills and build technology that solves real-world problems.
+💻 Preemptive Priority CPU Scheduling
 
-🤝 Let's Connect
+An implementation of the Preemptive Priority CPU Scheduling algorithm.
 
-"LinkedIn" (https://www.linkedin.com/in/ann-smilu-norby-30928b32b)
+🧩 LeetCode Solutions
+
+A collection of coding problems and solutions for practicing programming and problem-solving.
+
+🌱 My Goal
+
+To continuously improve my programming skills, explore emerging technologies, and build meaningful projects.
 
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile! Feel free to explore my repositories.
