@@ -48,8 +48,12 @@ A Java Swing-based application integrated with MySQL using JDBC. Includes user r
 ### 💻 Preemptive Priority CPU Scheduling
 An implementation of the Preemptive Priority CPU Scheduling algorithm, demonstrating operating system scheduling concepts.
 
+[View Repository](https://github.com/annsmilu/Preemptive-Priority-CPU-Scheduling)
+
 ### 🧩 LeetCode Solutions
 A collection of coding problems and solutions focused on improving programming skills and algorithmic thinking.
+
+[View Repository](https://github.com/annsmilu/LeetCode-Solutions)
 
 ## 🌱 Currently Learning
 
