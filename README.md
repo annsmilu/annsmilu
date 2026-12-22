@@ -64,6 +64,7 @@ To strengthen my technical and analytical skills, develop practical projects, an
 ## 🤝 Connect With Me
 
 - GitHub: [@annsmilu](https://github.com/annsmilu)
+- LinkedIn: [@ann-smilu-norby-30928b32b](https://www.linkedin.com/in/ann-smilu-norby-30928b32b)
 
 ---
 
