@@ -43,6 +43,8 @@ A Java-based hostel management project designed to simplify hostel administratio
 ### 📚 Library Management System
 A Java Swing-based application integrated with MySQL using JDBC. Includes user registration, book management, borrowing, returning, and transaction tracking.
 
+[View Repository](https://github.com/annsmilu/Library-Management-System)
+
 ### 💻 Preemptive Priority CPU Scheduling
 An implementation of the Preemptive Priority CPU Scheduling algorithm, demonstrating operating system scheduling concepts.
 
